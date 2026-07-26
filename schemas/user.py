@@ -9,7 +9,7 @@ class UserCreate(BaseModel):
 
 class UserOut(BaseModel):
     id: int
-    name: EmailStr
+    name: str
     email: EmailStr
 
     class Config:
